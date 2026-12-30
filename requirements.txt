@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+networkx
+scikit-learn
+torch
+gymnasium
+tensornetwork
+matplotlib
